@@ -1,3 +1,8 @@
+2026.12.02, v5.10.5
+
+feature:
+- 37ba22a @putout/babel: @babel/parser v8.1.5
+
 2026.11.27, v5.10.4
 
 feature:
