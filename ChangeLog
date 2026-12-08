@@ -1,3 +1,9 @@
+2026.12.08, v5.10.6
+
+feature:
+- 4496b4d @putout/babel: eslint-plugin-putout v32.0.0
+- 03736e8 @putout/babel: @babel/parser v8.1.6
+
 2026.12.02, v5.10.5
 
 feature:
